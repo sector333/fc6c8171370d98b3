@@ -1,0 +1,9 @@
+Video URL:
+https://sector333.github.io/player/?list=https://raw.githubusercontent.com/sector333/fc6c8171370d98b3/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://sector333.github.io/player/?list=https://raw.githubusercontent.com/sector333/fc6c8171370d98b3/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Signs & Songs [ParanDark modified]): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/e3790d6fc612ab56_eng_0.ass
+  - eng (Full Subtitles [ParanDark]): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/e798455a9e09689c_eng_1.ass
